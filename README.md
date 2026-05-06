@@ -1,0 +1,16 @@
+# Ejercicios con MongoDB (noSQL) donde hemos aplicado las siguientes funciones para hacer consultas:
+- distinct().length
+- findOne()
+- aggregate($lookup, from, localField, foreignField, as)
+- $unwind
+- $sort
+- %limit
+- countDocuments()
+- find
+- $or
+- $gte , $lte
+- $regex
+- $options
+- $group
+- $match
+- visualización en mapa a través de datos georeferenciados con QGIS
